@@ -15,14 +15,14 @@ This sample demonstrates how to prevent the default save action from being trigg
 ## Prerequisites
 
 - Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- .NET 10 SDK
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file located in the `PreventEnterKey` project folder.
+2. Open `PreventEnterKey.sln` located at the repository root.
 3. Restore all NuGet packages.
 4. Set the appropriate startup project from the `PreventEnterKey` solution if required.
 5. Build the solution.
@@ -32,7 +32,7 @@ This sample demonstrates how to prevent the default save action from being trigg
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the project directory inside the `PreventEnterKey` folder.
+3. Stay in the repository root.
 
 ```bash
 dotnet restore
@@ -43,7 +43,7 @@ dotnet run
 
 ## Project Structure
 
-- `PreventEnterKey/Pages/` — contains the page that renders the Grid and editing scenario.
+- `Components/Pages/` — contains the page that renders the Grid and editing scenario.
 
 ## Support and Feedback
 
